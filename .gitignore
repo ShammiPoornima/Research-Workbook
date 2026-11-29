@@ -1,0 +1,9 @@
+dataset/
+code/splits/
+code/runs/
+runs_debug/
+runs*/
+*.csv
+gpuenv/
+__pycache__/
+.ipynb_checkpoints/
